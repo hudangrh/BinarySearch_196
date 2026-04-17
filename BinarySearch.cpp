@@ -68,8 +68,11 @@ void display()
     cout << endl;
 }
 
-
-    
-        
-    
-}
+void binarySearch()
+{
+    char ulang;
+    do
+    {
+        cout << "\n===============================\n";
+        cout << "    Pencarian Binary Search      \n";
+        cout << "===================================";
