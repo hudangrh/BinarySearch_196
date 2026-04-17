@@ -21,6 +21,12 @@ void input()
             cout << "\n[!] Jumalah elemen tidak boleh lebih dari 10.silakan coba lagi.\n";
         }
     }
+    cout << "==============================\n";
+    cout << "    Masukkan elemen array \n";
+    cout << "==============================\n";
+
+    for (int 1 = 0; i < nPanjang; i++)
+    
 
     
         
