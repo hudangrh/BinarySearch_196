@@ -76,3 +76,9 @@ void binarySearch()
         cout << "\n===============================\n";
         cout << "    Pencarian Binary Search      \n";
         cout << "===================================";
+       
+        cout << "Masukkan elemen yang ingin dicari :";
+        cin >> x;
+
+        int low = 0;
+        int high = nPanjang - 1;
