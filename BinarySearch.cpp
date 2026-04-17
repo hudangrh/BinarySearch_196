@@ -26,7 +26,12 @@ void input()
     cout << "==============================\n";
 
     for (int 1 = 0; i < nPanjang; i++)
-    
+    {
+        cout << "elemen ke-" << (i+1) << "=";
+        cin >> element[i];
+    }
+}  
+
 
     
         
