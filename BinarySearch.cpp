@@ -92,3 +92,11 @@ void binarySearch()
                 cout << "\n[$] Elemen " << x << "DItemukan pada indeks" << mid << "\n";
                 return;
             }
+            if (x < element[mid])
+            {
+                high = mid - 1;
+            }
+            if (x > element[mid])
+            {
+                low = mid + 1;
+            }
