@@ -83,7 +83,7 @@ void binarySearch()
         int low = 0;
         int high = nPanjang - 1;
 
-      do
+    do
         {
             int mid = (low + high) / 2;
 
@@ -111,4 +111,12 @@ void binarySearch()
             cin >> ulang;
 
     }       while (ulang == 'y' || ulang == 'Y');
+}
+
+int main()
+{
+    input();
+    BubbleSortArray();
+    display();
+    binarySearch();
 }
