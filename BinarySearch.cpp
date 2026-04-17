@@ -51,6 +51,13 @@ Void BubbleSortArray()
     }
 }
 
+void display()
+{
+    cout << "\n====================================\n";
+    cout << " Elemen Array Setelah Diurutkan (asc) \n";
+    cout << "========================================";
+
+
 
     
         
